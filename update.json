@@ -1,0 +1,12 @@
+{
+  "code": 274,
+  "version": "8.71.0",
+  "file": "towel-8.71.0.update",
+  "bytes": 27735309,
+  "sha256": "2cb61ce4523775457a97d0698e89557376a66538e84e6c8698520604f6e88b33",
+  "minSdk": 23,
+  "news": [
+    "Catch-up: when a show ends, the next one on that channel plays, unless you pick Stop watching (Settings, Playback to turn it off)",
+    "Fixed: catch-up could close the app if its temporary file was deleted while ads were being looked for"
+  ]
+}
